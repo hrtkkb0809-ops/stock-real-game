@@ -2,7 +2,7 @@
   "name": "Trade Now",
   "short_name": "Trade Now",
   "lang": "ja",
-  "start_url": "./?v=2026-12-20c",
+  "start_url": "./?v=2026-12-20i",
   "scope": ".",
   "display": "standalone",
   "orientation": "any",
